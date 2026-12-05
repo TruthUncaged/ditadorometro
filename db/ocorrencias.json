@@ -1,13 +1,40 @@
 {
-  "updatedAt": "23 de novembro de 2026",
+  "updatedAt": "5 de dezembro de 2026",
   "items": [
+    {
+      "id": "pl-indulto-bolsonaro",
+      "sort": "2026-11-28",
+      "when": "28 a 30 nov. 2026",
+      "power": "eleicoes",
+      "title": "Presidente do PL marca reunião com Lula para pedir indulto ou anistia a Jair Bolsonaro e a condenados pela trama golpista e pelo 8 de janeiro; o encontro é cancelado depois de críticas de aliados",
+      "summary": "Segundo o SBT News, em 28 de novembro o presidente do PL, Valdemar Costa Neto, disse que pediria ao presidente Lula, em reunião marcada para 1º de dezembro no Palácio do Planalto, anistia para Jair Bolsonaro e outros condenados pela trama golpista e pelo 8 de janeiro; afirmou que o Congresso tem dificuldade para aprovar uma lei de anistia e que a alternativa seria um indulto presidencial, e disse que a conversa foi endossada por Bolsonaro, que mandou o recado pelo irmão, Renato Bolsonaro. Segundo o Correio da Manhã, a reunião foi cancelada em 29 de novembro, depois de críticas de aliados bolsonaristas; em 30 de novembro, Valdemar declarou: “Precisamos livrar o pessoal. Só tem um jeito, tem que ser o Lula. Indulto.” e “Se a gente não resolver isso, Bolsonaro morre preso”, e disse manter interesse no encontro. Bolsonaro cumpre pena de 27 anos e 3 meses por tentativa de golpe de Estado (ver ocorrência própria); as conversas do presidente do Senado sobre indulto ou anistia e a lei da dosimetria estão em ocorrências próprias.",
+      "response": "Segundo o Correio da Manhã, o presidente do PT, Edinho Silva, afirmou que o encontro visava aproximar o PL do governo e discutir apoio parlamentar, e não tratar de anistia; aliados de Lula avaliam que um perdão amplo enfrenta dificuldades, e Valdemar disse que o PL continuará na oposição. As reportagens não registram decisão do presidente sobre indulto.",
+      "institutions": [
+        "Presidência da República",
+        "Congresso Nacional"
+      ],
+      "status": "declaracao",
+      "cases": [
+        "A7"
+      ],
+      "sources": [
+        {
+          "outlet": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-quer-falar-comigo-e-eu-com-ele-afirma-valdemar"
+        },
+        {
+          "outlet": "Correio da Manhã",
+          "url": "https://www.correiodamanha.com.br/politica/2026/11/339436-valdemar-mantem-interesse-em-reuniao-com-lula-para-discutir-indulto-a-bolsonaro.html"
+        }
+      ]
+    },
     {
       "id": "fachin-arquiva-relatorio-proprio",
       "sort": "2026-11-19",
-      "when": "18 a 20 nov. 2026",
+      "when": "18 nov. a 3 dez. 2026",
       "power": "judiciario",
       "title": "Presidente do STF, relator provisório do caso Master, arquiva sob sigilo os relatórios da PF sobre menções a seis ministros no celular de Daniel Vorcaro, entre eles o que trata dele próprio, e envia à PGR os de outros quatro",
-      "summary": "Em 18 de novembro, a direção da Polícia Federal entregou ao presidente do STF, Edson Fachin, relator provisório do caso Banco Master, relatórios sobre menções a ministros da Corte em conversas encontradas no celular de Daniel Vorcaro. Em 19 de novembro, segundo a Agência Brasil e a Conjur, Fachin encaminhou à Procuradoria-Geral da República os relatórios sobre Alexandre de Moraes, André Mendonça, Kassio Nunes Marques e Dias Toffoli e arquivou os relatórios sobre Luiz Fux, Cármen Lúcia, Gilmar Mendes, Flávio Dino, Cristiano Zanin e o próprio Fachin. A decisão está sob segredo de Justiça, e os fundamentos do arquivamento não foram divulgados; o conteúdo dos relatórios também é sigiloso, de modo que não se conhecem o contexto das menções nem o grau de relação de cada ministro com Vorcaro ou seus associados, segundo as reportagens. Em 20 de novembro, segundo a Conjur, Fachin levantou o sigilo dos relatórios sobre Mendonça, a pedido do próprio ministro. Caberá ao procurador-geral, Paulo Gonet, pedir o arquivamento ou a abertura de investigação, que depende de autorização prévia do plenário do STF. A retirada da chefia dos delegados que fizeram a primeira versão dos relatórios consta em ocorrência própria, e o relatório anterior da PF sobre Moraes e Vorcaro, na ocorrência sobre o caso Master.",
+      "summary": "Em 18 de novembro, a direção da Polícia Federal entregou ao presidente do STF, Edson Fachin, relator provisório do caso Banco Master, relatórios sobre menções a ministros da Corte em conversas encontradas no celular de Daniel Vorcaro. Em 19 de novembro, segundo a Agência Brasil e a Conjur, Fachin encaminhou à Procuradoria-Geral da República os relatórios sobre Alexandre de Moraes, André Mendonça, Kassio Nunes Marques e Dias Toffoli e arquivou os relatórios sobre Luiz Fux, Cármen Lúcia, Gilmar Mendes, Flávio Dino, Cristiano Zanin e o próprio Fachin. A decisão está sob segredo de Justiça, e os fundamentos do arquivamento não foram divulgados; o conteúdo dos relatórios também é sigiloso, de modo que não se conhecem o contexto das menções nem o grau de relação de cada ministro com Vorcaro ou seus associados, segundo as reportagens. Em 20 de novembro, segundo a Conjur, Fachin levantou o sigilo dos relatórios sobre Mendonça, a pedido do próprio ministro. Caberá ao procurador-geral, Paulo Gonet, pedir o arquivamento ou a abertura de investigação, que depende de autorização prévia do plenário do STF. Segundo a Gazeta do Povo, em reportagem de 4 de dezembro, fontes ligadas à PF qualificaram as referências aos seis ministros cujos relatórios foram arquivados como menções feitas por terceiros, sem indicação de que os ministros tenham participado das conversas ou mantido comunicação direta com Vorcaro, e o conteúdo integral dos relatórios e a fundamentação individualizada do arquivamento seguem sob sigilo. Em 1º de dezembro, o procurador-geral pediu a Fachin que a PF complementasse os quatro relatórios enviados à PGR, por entender que eles se limitaram a reunir mensagens de Vorcaro sem analisar o contexto e deixaram de fora áudios, imagens, documentos e dados de outros aparelhos apreendidos, segundo texto com informações da Agência Brasil publicado por A Crítica; em 3 de dezembro, Fachin atendeu ao pedido e determinou que a complementação esclareça “o contexto, o alcance e o significado das interlocuções coligidas”, segundo a Agência Brasil. A retirada da chefia dos delegados que fizeram a primeira versão dos relatórios consta em ocorrência própria, e o relatório anterior da PF sobre Moraes e Vorcaro, na ocorrência sobre o caso Master.",
       "response": "As reportagens não trazem manifestação de Fachin ou do STF sobre os fundamentos do arquivamento. As reportagens não atribuem irregularidade a nenhum dos ministros citados. Segundo a Gazeta do Povo, o diretor-geral da PF, Andrei Rodrigues, disse ao Senado que os documentos foram pedidos pessoalmente por Fachin e têm caráter descritivo, não de investigação formal.",
       "institutions": [
         "STF",
@@ -30,6 +57,18 @@
         {
           "outlet": "Gazeta do Povo",
           "url": "https://gazetadopovo.com.br/republica/senadores-acusam-chefe-da-pf-de-alterar-relatorios-para-proteger-ministros-do-stf"
+        },
+        {
+          "outlet": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/caso-master-por-que-seis-relatorios-sobre-ministros-do-stf-foram-arquivados/"
+        },
+        {
+          "outlet": "A Crítica (com informações da Agência Brasil)",
+          "url": "https://acritica.net/justica/gonet-pede-ampliacao-de-relatorios-da-pf-sobre-quatro-ministros-do-stf-no-caso-master/"
+        },
+        {
+          "outlet": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-manda-pf-complementar-relatorios-sobre-ministros-e-master"
         }
       ]
     },
@@ -345,10 +384,10 @@
     {
       "id": "flavio-passaporte",
       "sort": "2026-10-25",
-      "when": "23 out. a 20 nov. 2026",
+      "when": "23 out. a 1º dez. 2026",
       "power": "judiciario",
       "title": "Na noite da apuração, Moraes autoriza, a pedido da PF, a retenção dos passaportes de Flávio Bolsonaro",
-      "summary": "O pedido da Polícia Federal, de 16 páginas, foi assinado às 21h16 de 25 de outubro, sete minutos depois de o TSE oficializar a derrota de Flávio Bolsonaro (PL-RJ) no segundo turno. O ministro Alexandre de Moraes concedeu a medida na mesma noite, sem consulta prévia à Procuradoria-Geral da República, e ela foi cumprida na manhã seguinte. A PF citou um inquérito sigiloso sobre lavagem de dinheiro atribuída ao advogado Willer Tomaz, em que Flávio aparece como usuário master de uma conta de empresa de Tomaz em Portugal até maio de 2025, e uma declaração de Eduardo Bolsonaro, em 23 de outubro, de que seria a favor de o irmão deixar o país se perdesse a eleição. Segundo a PF, Tomaz está em Miami desde agosto. Flávio não entregou os documentos, e a PF cancelou os passaportes comum e diplomático em 27 de outubro. Segundo a CNN Brasil, ele cruzou para a Argentina com passaporte italiano e entrou nos Estados Unidos, por Miami, com o passaporte diplomático já cancelado; a Agência Brasil registrou que não havia saída formal do país. Em 23 de outubro, dois dias antes da votação, Moraes já havia determinado, segundo a Agência Brasil, o bloqueio de até R$ 6 bilhões de Willer Tomaz, a quebra de seus sigilos bancário, fiscal e cambial, a suspensão de seus passaportes e a paralisação das atividades de suas empresas, depois de a PF apontar que ele viajara a Miami após ser alvo de busca na Operação Sem Desconto; Flávio disse ter apenas relação pessoal com Tomaz. Em 29 de outubro, segundo a CNN Brasil, a defesa de Flávio anunciou que pedirá ao presidente do STF, Edson Fachin, a saída de Moraes da relatoria: por prevenção, por entender que o juiz natural seria André Mendonça, relator da Operação Sem Desconto, de onde a investigação derivou; e por suspeição, porque o relatório da PF cita uma empresa com cotas da mesma aeronave usada por Moraes, cedida no contrato do escritório de sua esposa com Daniel Vorcaro. Segundo a Gazeta do Povo, a petição foi encaminhada a Fachin em 1º de novembro: pede que Moraes seja declarado impedido, com redistribuição a Mendonça, ou, se o impedimento não for reconhecido, suspeito, e a revogação das cautelares (cancelamento dos passaportes, entrega do passaporte italiano e proibição de contato com Willer Tomaz); a defesa contesta o risco de fuga baseado em declarações de terceiros e a imposição das medidas na noite da eleição sem manifestação prévia da PGR. Segundo a defesa, citada pela Gazeta do Povo, o banco negou que Flávio fosse “usuário master” de contas ligadas a Tomaz. Segundo a Gazeta do Povo, que teve acesso à decisão sigilosa de 25 de outubro, Moraes citou como fundamentos o alerta da PF sobre a possibilidade de Flávio deixar o país e a declaração dele, após o anúncio do resultado, de que não reconhecia a vitória de Lula, lida pelo ministro como intenção de questionar as eleições. Em 20 de novembro, em julgamento virtual da Primeira Turma aberto até 30 de novembro, Moraes votou por rejeitar o recurso da defesa e manter a apreensão dos passaportes e a proibição de contato com Willer Tomaz, citando o descumprimento da ordem de entrega dos documentos e o “potencial para obstruir as investigações em curso”, segundo a Gazeta do Povo e o Agora RN; faltavam os votos de Cármen Lúcia, Cristiano Zanin e Flávio Dino. As reportagens não registram decisão de Fachin sobre o pedido de afastamento de Moraes.",
+      "summary": "O pedido da Polícia Federal, de 16 páginas, foi assinado às 21h16 de 25 de outubro, sete minutos depois de o TSE oficializar a derrota de Flávio Bolsonaro (PL-RJ) no segundo turno. O ministro Alexandre de Moraes concedeu a medida na mesma noite, sem consulta prévia à Procuradoria-Geral da República, e ela foi cumprida na manhã seguinte. A PF citou um inquérito sigiloso sobre lavagem de dinheiro atribuída ao advogado Willer Tomaz, em que Flávio aparece como usuário master de uma conta de empresa de Tomaz em Portugal até maio de 2025, e uma declaração de Eduardo Bolsonaro, em 23 de outubro, de que seria a favor de o irmão deixar o país se perdesse a eleição. Segundo a PF, Tomaz está em Miami desde agosto. Flávio não entregou os documentos, e a PF cancelou os passaportes comum e diplomático em 27 de outubro. Segundo a CNN Brasil, ele cruzou para a Argentina com passaporte italiano e entrou nos Estados Unidos, por Miami, com o passaporte diplomático já cancelado; a Agência Brasil registrou que não havia saída formal do país. Em 23 de outubro, dois dias antes da votação, Moraes já havia determinado, segundo a Agência Brasil, o bloqueio de até R$ 6 bilhões de Willer Tomaz, a quebra de seus sigilos bancário, fiscal e cambial, a suspensão de seus passaportes e a paralisação das atividades de suas empresas, depois de a PF apontar que ele viajara a Miami após ser alvo de busca na Operação Sem Desconto; Flávio disse ter apenas relação pessoal com Tomaz. Em 29 de outubro, segundo a CNN Brasil, a defesa de Flávio anunciou que pedirá ao presidente do STF, Edson Fachin, a saída de Moraes da relatoria: por prevenção, por entender que o juiz natural seria André Mendonça, relator da Operação Sem Desconto, de onde a investigação derivou; e por suspeição, porque o relatório da PF cita uma empresa com cotas da mesma aeronave usada por Moraes, cedida no contrato do escritório de sua esposa com Daniel Vorcaro. Segundo a Gazeta do Povo, a petição foi encaminhada a Fachin em 1º de novembro: pede que Moraes seja declarado impedido, com redistribuição a Mendonça, ou, se o impedimento não for reconhecido, suspeito, e a revogação das cautelares (cancelamento dos passaportes, entrega do passaporte italiano e proibição de contato com Willer Tomaz); a defesa contesta o risco de fuga baseado em declarações de terceiros e a imposição das medidas na noite da eleição sem manifestação prévia da PGR. Segundo a defesa, citada pela Gazeta do Povo, o banco negou que Flávio fosse “usuário master” de contas ligadas a Tomaz. Segundo a Gazeta do Povo, que teve acesso à decisão sigilosa de 25 de outubro, Moraes citou como fundamentos o alerta da PF sobre a possibilidade de Flávio deixar o país e a declaração dele, após o anúncio do resultado, de que não reconhecia a vitória de Lula, lida pelo ministro como intenção de questionar as eleições. Em 20 de novembro, em julgamento virtual da Primeira Turma aberto até 30 de novembro, Moraes votou por rejeitar o recurso da defesa e manter a apreensão dos passaportes e a proibição de contato com Willer Tomaz, citando o descumprimento da ordem de entrega dos documentos e o “potencial para obstruir as investigações em curso”, segundo a Gazeta do Povo e o Agora RN; faltavam os votos de Cármen Lúcia, Cristiano Zanin e Flávio Dino. Zanin, Dino e Cármen Lúcia acompanharam o relator, e a Primeira Turma manteve por unanimidade o cancelamento dos passaportes comum e diplomático, segundo o Diario de Pernambuco e A Crítica, em reportagens de 1º de dezembro; a PGR havia se manifestado contra o recurso, por entender que a situação que autorizou as cautelares se mantinha inalterada, segundo o Diario de Pernambuco. As reportagens não registram decisão de Fachin sobre o pedido de afastamento de Moraes.",
       "response": "Flávio Bolsonaro contesta a base da decisão e pergunta se a medida seria tomada caso ele tivesse vencido; integrantes da campanha falam em retaliação política. O STF não informou quando a decisão, sob sigilo, foi assinada. O escritório de Viviane Barci de Moraes nega a relação comercial apontada pela defesa, e Flávio e Willer Tomaz negam irregularidades, segundo a Gazeta do Povo. As reportagens consultadas não trazem manifestação de Moraes, de Fachin ou da PGR sobre os pedidos.",
       "institutions": [
         "STF",
@@ -399,6 +438,14 @@
         {
           "outlet": "Agora RN",
           "url": "https://agorarn.com.br/brasil/moraes-vota-manter-passaportes-flavio-bolsonaro/"
+        },
+        {
+          "outlet": "Diario de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/politica/2026/12/11730359-primeira-turma-do-stf-rejeita-pedido-de-flavio-e-mantem-suspensao-de-passaportes.html"
+        },
+        {
+          "outlet": "A Crítica",
+          "url": "https://acritica.net/justica/stf-mantem-por-unanimidade-cancelamento-dos-passaportes-de-flavio-bolsonaro/"
         }
       ]
     },
@@ -837,10 +884,10 @@
     {
       "id": "lei-dosimetria",
       "sort": "2026-04-30",
-      "when": "dez. 2025 – mai. 2026",
+      "when": "dez. 2025 – dez. 2026",
       "power": "legislativo",
       "title": "Congresso derruba veto e promulga lei que reduz as penas dos condenados pelo 8 de janeiro; STF suspende a aplicação",
-      "summary": "O PL 2.162/2023, versão reduzida de um projeto que tratava de anistia, foi aprovado pela Câmara em dezembro de 2025 e pelo Senado em 17 de dezembro, por 48 votos a 25 e 1 abstenção, com relatório que limitou expressamente os efeitos aos crimes do contexto de 8 de janeiro de 2023, segundo a Gazeta do Povo. O texto proíbe a soma das penas de crimes contra a democracia cometidos num mesmo contexto e reduz para 1/6 da pena o tempo para progressão de regime, alcançando o ex-presidente Jair Bolsonaro, condenado a 27 anos e 3 meses. Em 8 de janeiro de 2026, Lula vetou integralmente o projeto. Em 30 de abril de 2026, o Congresso derrubou o veto por 318 votos a 144 na Câmara e 49 a 24 no Senado; o presidente do Congresso, Davi Alcolumbre, determinou a retirada de um trecho sobre progressão de regime para evitar sobreposição com a Lei Antifacção e, em 8 de maio, promulgou a lei. ABI, Federação PSOL-Rede e Federação PT-PCdoB-PV ajuizaram ações diretas de inconstitucionalidade; em 9 de maio, o relator, ministro Alexandre de Moraes, suspendeu a aplicação da lei até que a Corte analise sua constitucionalidade, segundo a IstoÉ.",
+      "summary": "O PL 2.162/2023, versão reduzida de um projeto que tratava de anistia, foi aprovado pela Câmara em dezembro de 2025 e pelo Senado em 17 de dezembro, por 48 votos a 25 e 1 abstenção, com relatório que limitou expressamente os efeitos aos crimes do contexto de 8 de janeiro de 2023, segundo a Gazeta do Povo. O texto proíbe a soma das penas de crimes contra a democracia cometidos num mesmo contexto e reduz para 1/6 da pena o tempo para progressão de regime, alcançando o ex-presidente Jair Bolsonaro, condenado a 27 anos e 3 meses. Em 8 de janeiro de 2026, Lula vetou integralmente o projeto. Em 30 de abril de 2026, o Congresso derrubou o veto por 318 votos a 144 na Câmara e 49 a 24 no Senado; o presidente do Congresso, Davi Alcolumbre, determinou a retirada de um trecho sobre progressão de regime para evitar sobreposição com a Lei Antifacção e, em 8 de maio, promulgou a lei. ABI, Federação PSOL-Rede e Federação PT-PCdoB-PV ajuizaram ações diretas de inconstitucionalidade; em 9 de maio, o relator, ministro Alexandre de Moraes, suspendeu a aplicação da lei até que a Corte analise sua constitucionalidade, segundo a IstoÉ. Em 4 de dezembro de 2026, no plenário virtual aberto até 15 de dezembro, Moraes votou pela validade da lei e pela improcedência das quatro ações, segundo a Agência Brasil; até 5 de dezembro, Dias Toffoli, Gilmar Mendes, Cristiano Zanin e Nunes Marques o acompanharam, com placar de 5 a 0, faltando um voto para a maioria, segundo a Agência Brasil e o Congresso em Foco. Segundo o Congresso em Foco, Moraes considera inconstitucional o perdão aos responsáveis por crimes contra a democracia, e Nunes Marques divergiu nesse ponto. A suspensão determinada em maio vale até o fim do julgamento, segundo a Agência Brasil.",
       "response": "O Planalto sustentou que a lei representa retrocesso, viola a proporcionalidade, a isonomia e a impessoalidade, e que o texto deveria ter voltado à Câmara após as mudanças feitas pelo Senado. O relator no Senado, Esperidião Amin (PP-SC), afirmou que a alteração feita pelo Senado foi emenda de redação, que não exigia nova análise da Câmara; o senador Eduardo Girão (Novo-CE) chamou a derrubada do veto de “iniciativa de pacificação”. Na base do governo, o senador Marcelo Castro (MDB) disse que o texto “alivia para os comandantes do golpe”.",
       "institutions": [
         "Câmara dos Deputados",
@@ -872,6 +919,18 @@
         {
           "outlet": "IstoÉ",
           "url": "https://istoe.com.br/ptpcdob-e-pv-apresentam-acao-ao-stf-para-derrubar-dosimetria-que-beneficia-bolsonaro"
+        },
+        {
+          "outlet": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-vota-favor-da-lei-da-dosimetria-e-placar-esta-4-0-no-stf"
+        },
+        {
+          "outlet": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/seguindo-relator-nunes-marques-vota-favor-da-lei-da-dosimetria"
+        },
+        {
+          "outlet": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132209/com-voto-de-nunes-marques-stf-tem-5-a-0-pela-lei-da-dosimetria"
         }
       ]
     },
@@ -932,6 +991,38 @@
         {
           "outlet": "Portal Tela",
           "url": "https://www.portaltela.com/politica/2026/03/28/cpmi-do-inss-encerra-sem-relatorio-final/"
+        }
+      ]
+    },
+    {
+      "id": "moraes-busca-jornalista-dino",
+      "sort": "2026-03-10",
+      "when": "mar.–ago. 2026",
+      "power": "judiciario",
+      "title": "Moraes autoriza busca da PF na casa de jornalista que publicou reportagens sobre carro oficial usado pela família de Flávio Dino e, meses depois, contra o ex-secretário apontado como fonte das reportagens",
+      "summary": "Em decisão de 4 de março de 2026, a pedido da Polícia Federal, o ministro Alexandre de Moraes autorizou busca pessoal e domiciliar em endereços do jornalista maranhense Luís Pablo Conceição Almeida, do Blog do Luís Pablo, em São Luís, com apreensão de celulares, computadores e outros dispositivos e análise de dados armazenados na nuvem, por suspeita do crime de perseguição (art. 147-A do Código Penal) contra o ministro Flávio Dino, segundo a Agência O Globo publicada pelo InfoMoney. Desde novembro de 2025, o blog publicava reportagens segundo as quais um carro do Tribunal de Justiça do Maranhão era usado por familiares de Dino em São Luís. A busca foi cumprida em 10 de março, com apreensão de celulares e de um notebook; segundo o Times Brasil, Moraes citou indícios de perseguição a partir de publicações na internet e nas redes sociais, afirmou que as reportagens poderiam indicar uso de mecanismos estatais para identificar veículos oficiais e disse que as condutas teriam modo semelhante ao investigado no Inquérito 4.781, o inquérito das fake news. Em 11 de agosto, segundo o Congresso em Foco, Moraes determinou busca e apreensão contra o ex-secretário de Segurança Pública do Maranhão Raimundo Cutrim, apontado na decisão como fonte do jornalista; segundo a assessoria do STF, a medida foi pedida pela PF, com parecer favorável da PGR, e a defesa afirma que o mandado se baseou em informações obtidas após a quebra de sigilo do jornalista.",
+      "response": "O gabinete de Dino afirmou em nota que a segurança institucional do ministro foi alertada em 2025 sobre “monitoramento ilegal dos seus deslocamentos em São Luís”, com a publicação de placas de veículos, do número de agentes e de nomes de seguranças, e que o caso “não tem correlação com crimes contra a honra ou liberdade de expressão ou inquérito das fake news”, segundo o Times Brasil. Em nota conjunta, ABERT, ANER e ANJ afirmaram: “A atividade jornalística, independentemente do veículo e de sua linha editorial, conta com a proteção constitucional do sigilo da fonte”, e pediram a revisão da medida. A defesa de Cutrim afirma que ele é tratado pelos autores dos mandados como fonte jornalística.",
+      "institutions": [
+        "STF",
+        "Polícia Federal",
+        "PGR"
+      ],
+      "status": "em-curso",
+      "cases": [
+        "D8"
+      ],
+      "sources": [
+        {
+          "outlet": "InfoMoney (Agência O Globo)",
+          "url": "https://www.infomoney.com.br/?p=3248127"
+        },
+        {
+          "outlet": "Times Brasil",
+          "url": "https://timesbrasil.com.br/brasil/entidades-de-imprensa-criticam-decisao-de-moraes-que-determinou-busca-e-apreensao-em-casa-de-jornalista/"
+        },
+        {
+          "outlet": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/121173/moraes-autoriza-busca-contra-fonte-de-reportagens-sobre-flavio-dino"
         }
       ]
     },
@@ -1757,6 +1848,42 @@
         {
           "outlet": "Estado de Minas",
           "url": "https://www.em.com.br/app/noticia/politica/2021/08/09/interna_politica,1294273/marinha-desfile-foi-planejado-antes-de-agenda-da-pec-do-voto-impresso.shtml"
+        }
+      ]
+    },
+    {
+      "id": "sigilos-cem-anos-2021",
+      "sort": "2021-01-08",
+      "when": "jan. 2021 – mai. 2023",
+      "power": "executivo",
+      "title": "Governo federal impõe sigilos de até 100 anos ao cartão de vacinação do presidente e ao processo disciplinar do general Pazuello; em 2023, a CGU revê 252 sigilos e derruba a maioria",
+      "summary": "Em janeiro de 2021, em resposta a pedido pela Lei de Acesso à Informação feito pela coluna de Guilherme Amado, da revista Época, a Presidência da República impôs sigilo de até 100 anos ao cartão de vacinação de Jair Bolsonaro e às informações sobre as vacinas que ele recebeu, afirmando que os dados “dizem respeito à intimidade, à vida privada, à honra e à imagem” do presidente, segundo o Metrópoles. O Exército pôs sob sigilo de 100 anos o processo administrativo aberto em maio de 2021 contra o general Eduardo Pazuello, ex-ministro da Saúde, que participou de uma motociata no Rio de Janeiro a convite de Bolsonaro; a Força alegou tratar-se de informação pessoal, com base na Lei de Acesso à Informação, e que a divulgação poderia abalar a hierarquia militar, e o então comandante, Paulo Sérgio Nogueira, arquivou o caso, segundo a Agência Estado publicada por A Gazeta. Em fevereiro de 2023, a CGU planejava retirar o sigilo do cartão de vacinação, segundo a Folha de S.Paulo citada pelo Correio Braziliense, e o Exército divulgou o processo de Pazuello, de 17 páginas, por determinação da CGU, segundo A Gazeta. Em maio de 2023, o ministro da CGU, Vinícius Carvalho, afirmou que o órgão revisou 252 sigilos impostos no governo anterior e que a maioria foi derrubada, com entrega das informações a quem as havia pedido, segundo o Correio Braziliense.",
+      "response": "A Presidência fundamentou o sigilo do cartão na proteção da intimidade e da vida privada do presidente, e o Exército sustentou que o processo de Pazuello continha informação pessoal. O senador Flávio Bolsonaro chamou a retirada prevista do sigilo do cartão de “inadequada” e de “até uma ilegalidade”, segundo o Correio Braziliense. As reportagens consultadas não trazem manifestação de Jair Bolsonaro sobre a revisão de 2023.",
+      "institutions": [
+        "Presidência da República",
+        "Exército",
+        "CGU"
+      ],
+      "status": "revertido",
+      "cases": [
+        "F7"
+      ],
+      "sources": [
+        {
+          "outlet": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/planalto-impoe-sigilo-de-ate-100-anos-a-cartao-de-vacinacao-de-bolsonaro"
+        },
+        {
+          "outlet": "A Gazeta (Agência Estado)",
+          "url": "https://www.agazeta.com.br/brasil/exercito-cumpre-ordem-do-governo-e-tira-sigilo-de-processo-de-pazuello-0223"
+        },
+        {
+          "outlet": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/politica/2023/02/amp/5074046-cgu-retirara-sigilo-de-cartao-de-vacina-de-bolsonaro.html"
+        },
+        {
+          "outlet": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/politica/2023/05/amp/5094982-cgu-retira-252-sigilos-impostos-pela-gestao-bolsonaro.html"
         }
       ]
     },
