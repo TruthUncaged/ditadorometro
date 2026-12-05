@@ -17,9 +17,11 @@ export default function Method({ dimensions, status, powers, notes, coverage, co
             que define a dimensão afetada e a gravidade, de 0 (não pontua) a 3 (grave). A gravidade mede o alcance e
             a irreversibilidade do ato, não o seu motivo. Quando dois códigos caem na mesma dimensão, vale o mais
             grave; a dimensão mais grave de uma ocorrência conta por inteiro, a segunda conta pela metade e, a partir
-            da terceira, não soma. A gravidade é multiplicada pelo peso da resposta institucional. Os pontos de cada
+            da terceira, não soma; em empate de gravidade, conta inteira a dimensão que vem antes em ordem alfabética,
+            o que não muda o total da ocorrência. A gravidade é multiplicada pelo peso da resposta institucional. Os pontos de cada
             dimensão são somados e limitados a um teto próprio (100%), menor nas dimensões em que as ocorrências são
-            raras e graves. O nível geral é a média das seis dimensões.
+            raras e graves. O nível geral é a média das seis dimensões, arredondada para inteiro antes de definir o
+            estágio.
           </p>
 
           <ol className="method-dims">

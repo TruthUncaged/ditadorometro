@@ -56,8 +56,8 @@ Todos os verificadores conferem tudo, mas cada um aprofunda o seu **foco**, info
 
 Para **toda** mudança que não seja remoção, calcule os pontos de forma independente: para cada dimensão, tome a
 maior gravidade entre os códigos daquela dimensão; ordene as dimensões da mais grave para a menos grave; a primeira
-vale a gravidade inteira, a segunda vale metade, e a partir da terceira não soma; multiplique o total pelo
-multiplicador do `status`. Códigos de contexto (N1–N5) valem 0.
+vale a gravidade inteira, a segunda vale metade, e a partir da terceira não soma (em empate de gravidade, a
+ordem entre as duas não muda o total); multiplique o total pelo multiplicador do `status`. Códigos de contexto (N1–N5) valem 0.
 
 ## Votos
 

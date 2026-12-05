@@ -8,7 +8,7 @@
 
 import { mkdirSync, writeFileSync } from 'node:fs'
 import { openDatabase } from '../src/services/repository.node.js'
-import { computeScore, itemPoints } from '../src/services/scoring.js'
+import { computeScore, itemPoints, roundTo } from '../src/services/scoring.js'
 import { levelFor } from '../src/services/levels.js'
 import { updatedAtToIso } from '../src/services/dates.js'
 
@@ -32,7 +32,7 @@ function parseUpdatedAt(text) {
 const dayOf = (sort) => new Date(`${sort.slice(0, 10)}T12:00:00-03:00`)
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
-const fmt = (n) => n.toFixed(1).replace('.', ',')
+const fmt = (n) => roundTo(n, 1).toFixed(1).replace('.', ',')
 
 const updated = parseUpdatedAt(UPDATED_AT)
 const { score, dimensions } = computeScore(NEWS, db.model)
@@ -48,7 +48,7 @@ const indexItem = {
   html: [
     `<p><strong>Estágio ${level.id} de 6: ${esc(level.name)}.</strong> ${esc(level.summary)}</p>`,
     '<ul>',
-    ...dimensions.map((d) => `<li>${esc(d.name)}: ${Math.round(d.ratio * 100)}% (${fmt(d.raw)} pontos)</li>`),
+    ...dimensions.map((d) => `<li>${esc(d.name)}: ${d.percent}% (${fmt(d.raw)} pontos)</li>`),
     '</ul>',
     `<p>Registro atualizado em ${esc(UPDATED_AT)}, com ${NEWS.length} ocorrências.</p>`,
   ].join(''),

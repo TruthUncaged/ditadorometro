@@ -7,7 +7,7 @@ import { join } from 'node:path'
 import { tmpdir } from 'node:os'
 import { openDatabase, readRegisterFile, writeRegisterFile } from '../src/services/repository.node.js'
 import { createRepository } from '../src/services/repository.js'
-import { itemWeights, itemPoints, itemContributions, computeScore, saturationOf } from '../src/services/scoring.js'
+import { itemWeights, itemPoints, itemContributions, computeScore, saturationOf, roundTo } from '../src/services/scoring.js'
 import { validateRegister, validateItem, validateModel, normalizeItem, ITEM_FIELDS } from '../src/services/validation.js'
 import { updatedAtToIso } from '../src/services/dates.js'
 import { buildSiteModel } from '../src/app/view-model.js'
@@ -74,6 +74,33 @@ test('pontos = gravidade x multiplicador; contexto vale 0', () => {
   near(itemPoints(item(['E1'], 'sem-apuracao'), model), 2 * model.status['sem-apuracao'].multiplier)
   near(itemPoints(item(['A2'], 'responsabilizado'), model), 3 * model.status.responsabilizado.multiplier)
   assert.equal(itemPoints(item(['N1'], 'contexto'), model), 0)
+})
+
+test('arredondamento decimal não sofre com ponto flutuante', () => {
+  assert.equal(roundTo(3 * 0.7, 1), 2.1)
+  assert.equal(roundTo(2.1 + 1.05, 1), 3.2)
+  assert.equal(roundTo(5.15, 1), 5.2)
+  assert.equal(roundTo((12.3 / 20) * 100), 62)
+  assert.equal(roundTo(64.85), 65)
+  assert.equal(roundTo(64.49), 64)
+  assert.equal(itemPoints(item(['A2', 'C3'], 'responsabilizado'), model), 3.15)
+})
+
+test('empate de gravidade: conta inteira a dimensão de identificador alfabeticamente anterior', () => {
+  const c = itemContributions(item(['D4', 'E2']), model)
+  near(c.arbitros, 3)
+  near(c.liberdades, 3 * model.secondDimensionWeight)
+})
+
+test('a terceira dimensão não soma mesmo se o modelo permitir mais dimensões', () => {
+  const wide = { ...model, maxDimensionsPerItem: 3 }
+  const c = itemContributions(item(['D4', 'E2', 'A2']), wide)
+  assert.equal(Object.keys(c).length, 2)
+  near(itemPoints(item(['D4', 'E2', 'A2']), wide), 3 + 3 * model.secondDimensionWeight)
+})
+
+test('cada dimensão traz o percentual inteiro já arredondado', () => {
+  for (const d of computeScore(db.items, model).dimensions) assert.equal(d.percent, roundTo(d.ratio * 100))
 })
 
 test('código ou situação desconhecidos são erro, inclusive nomes herdados do protótipo', () => {

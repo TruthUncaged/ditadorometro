@@ -6,7 +6,7 @@
 // Sai com código 1 se houver erro, o que bloqueia publicação e PR.
 import { openDatabase } from '../src/services/repository.node.js'
 import { validateModel, validateRegister } from '../src/services/validation.js'
-import { computeScore } from '../src/services/scoring.js'
+import { computeScore, roundTo } from '../src/services/scoring.js'
 import { levelFor } from '../src/services/levels.js'
 
 const onlyScore = process.argv.includes('--score')
@@ -35,4 +35,4 @@ if (errors.length) {
 const level = levelFor(score, db.levels)
 console.log(`✓ ${db.items.length} ocorrências válidas (atualizado em ${db.updatedAt})`)
 console.log(`  Índice: ${score}/100 — estágio ${level.id} de ${db.levels.length - 1}: ${level.name}`)
-for (const d of dimensions) console.log(`  ${d.short.padEnd(13)} ${String(Math.round(d.ratio * 100)).padStart(3)}%  (${d.raw.toFixed(1)} pts)`)
+for (const d of dimensions) console.log(`  ${d.short.padEnd(13)} ${String(d.percent).padStart(3)}%  (${roundTo(d.raw, 1).toFixed(1)} pts)`)

@@ -114,7 +114,10 @@ Para cada ocorrência:
 
 1. em cada dimensão, vale a **maior gravidade** entre os códigos daquela dimensão;
 2. a dimensão mais grave conta **por inteiro**, a segunda conta **pela metade** e, a partir da terceira, não soma
-   (um mesmo ato visto por vários ângulos não vale várias vezes mais que um ato de dimensão única);
+   (um mesmo ato visto por vários ângulos não vale várias vezes mais que um ato de dimensão única). Se duas
+   dimensões empatam na gravidade, conta por inteiro a que vem antes na ordem alfabética do identificador
+   (`arbitros`, `impunidade`, `legitimidade`, `liberdades`, `regras`, `violencia`); o total da ocorrência é o
+   mesmo, só muda em qual dimensão ele cai;
 3. o resultado é multiplicado pelo **multiplicador da situação**, que mede a resposta institucional. A linha de
    base (1,0) é um ato de Estado cumprido ou um caso em apuração; só há agravo quando há dever de apurar e inércia
    documentada, e só há desconto quando outra instituição reviu, reverteu ou puniu:
@@ -134,7 +137,10 @@ Para cada ocorrência:
 
 Os pontos são somados por dimensão e limitados a um **teto próprio de cada dimensão** (`saturation` em
 `db/metodo.json`), menor nas dimensões em que as ocorrências são raras e graves: Regras 20, Legitimidade 15,
-Violência 12, Liberdades 30, Árbitros 30, Impunidade 20. O índice é a média das seis dimensões, de 0 a 100. O código
+Violência 12, Liberdades 30, Árbitros 30, Impunidade 20. O índice é a média das seis dimensões, de 0 a 100,
+**arredondada para inteiro** (metade para cima) antes de definir o estágio: cada estágio ocupa 1/7 da escala, e o
+índice inteiro cai na faixa correspondente. Pontos e percentuais exibidos são arredondados do mesmo modo, a partir do
+valor decimal exato (3 × 0,7 é 2,1, não 2,0999…). O código
 está em `src/services/scoring.js`, e o mesmo cálculo é usado pelo site, pelo validador, pelo feed e pelos scripts de
 automação.
 

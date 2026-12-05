@@ -11,7 +11,7 @@ export default function Dimensions({ dimensions }) {
       </thead>
       <tbody>
         {dimensions.map((d) => {
-          const pct = Math.round(d.ratio * 100)
+          const pct = d.percent
           return (
             <tr key={d.id}>
               <th scope="row" title={d.description}>{d.name}</th>

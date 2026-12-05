@@ -5,6 +5,7 @@ import { writeFileSync, mkdirSync } from 'node:fs'
 import { dirname } from 'node:path'
 import { openDatabase } from '../src/services/repository.node.js'
 import { coverageStats } from '../src/services/coverage.js'
+import { roundTo } from '../src/services/scoring.js'
 
 const OUT = process.argv[2] ?? '.agent/cobertura.md'
 const DAYS = Number(process.argv[3] ?? 90)
@@ -12,7 +13,7 @@ const db = openDatabase()
 const c = coverageStats(db.items, db.model, { days: DAYS })
 const { powers, indicators } = db.model
 
-const fmt = (x) => x.toFixed(1).replace('.', ',')
+const fmt = (x) => roundTo(x, 1).toFixed(1).replace('.', ',')
 const rowsP = (stats) => Object.entries(stats).map(([p, s]) => `| ${powers[p]} | ${s.n} | ${fmt(s.pts)} |`).join('\n')
 const rowsD = (stats) => Object.entries(stats).map(([id, s]) => `| ${indicators.find((i) => i.id === id).short} | ${s.n} | ${fmt(s.pts)} |`).join('\n')
 
