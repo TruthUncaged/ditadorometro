@@ -887,8 +887,8 @@
       "when": "dez. 2025 – dez. 2026",
       "power": "legislativo",
       "title": "Congresso derruba veto e promulga lei que reduz as penas dos condenados pelo 8 de janeiro; STF suspende a aplicação",
-      "summary": "O PL 2.162/2023, versão reduzida de um projeto que tratava de anistia, foi aprovado pela Câmara em dezembro de 2025 e pelo Senado em 17 de dezembro, por 48 votos a 25 e 1 abstenção, com relatório que limitou expressamente os efeitos aos crimes do contexto de 8 de janeiro de 2023, segundo a Gazeta do Povo. O texto proíbe a soma das penas de crimes contra a democracia cometidos num mesmo contexto e reduz para 1/6 da pena o tempo para progressão de regime, alcançando o ex-presidente Jair Bolsonaro, condenado a 27 anos e 3 meses. Em 8 de janeiro de 2026, Lula vetou integralmente o projeto. Em 30 de abril de 2026, o Congresso derrubou o veto por 318 votos a 144 na Câmara e 49 a 24 no Senado; o presidente do Congresso, Davi Alcolumbre, determinou a retirada de um trecho sobre progressão de regime para evitar sobreposição com a Lei Antifacção e, em 8 de maio, promulgou a lei. ABI, Federação PSOL-Rede e Federação PT-PCdoB-PV ajuizaram ações diretas de inconstitucionalidade; em 9 de maio, o relator, ministro Alexandre de Moraes, suspendeu a aplicação da lei até que a Corte analise sua constitucionalidade, segundo a IstoÉ. Em 4 de dezembro de 2026, no plenário virtual aberto até 15 de dezembro, Moraes votou pela validade da lei e pela improcedência das quatro ações, segundo a Agência Brasil; até 5 de dezembro, Dias Toffoli, Gilmar Mendes, Cristiano Zanin e Nunes Marques o acompanharam, com placar de 5 a 0, faltando um voto para a maioria, segundo a Agência Brasil e o Congresso em Foco. Segundo o Congresso em Foco, Moraes considera inconstitucional o perdão aos responsáveis por crimes contra a democracia, e Nunes Marques divergiu nesse ponto. A suspensão determinada em maio vale até o fim do julgamento, segundo a Agência Brasil.",
-      "response": "O Planalto sustentou que a lei representa retrocesso, viola a proporcionalidade, a isonomia e a impessoalidade, e que o texto deveria ter voltado à Câmara após as mudanças feitas pelo Senado. O relator no Senado, Esperidião Amin (PP-SC), afirmou que a alteração feita pelo Senado foi emenda de redação, que não exigia nova análise da Câmara; o senador Eduardo Girão (Novo-CE) chamou a derrubada do veto de “iniciativa de pacificação”. Na base do governo, o senador Marcelo Castro (MDB) disse que o texto “alivia para os comandantes do golpe”.",
+      "summary": "O PL 2.162/2023, que começou como proposta de anistia e foi convertido em projeto de dosimetria das penas, segundo a Gazeta do Povo, foi aprovado pela Câmara em dezembro de 2025, segundo a Agência Câmara, e pelo Senado em 17 de dezembro, por 48 votos a 25 e 1 abstenção, com relatório que limitou expressamente os efeitos aos crimes do contexto de 8 de janeiro de 2023, segundo a Gazeta do Povo. O texto proíbe a soma das penas de crimes contra a democracia cometidos num mesmo contexto e reduz para 1/6 da pena o tempo para progressão de regime, alcançando o ex-presidente Jair Bolsonaro, condenado a 27 anos e 3 meses. Em 8 de janeiro de 2026, Lula vetou integralmente o projeto. Em 30 de abril de 2026, o Congresso derrubou o veto por 318 votos a 144 na Câmara e 49 a 24 no Senado; o presidente do Congresso, Davi Alcolumbre, determinou a retirada de um trecho sobre progressão de regime para evitar sobreposição com a Lei Antifacção e, em 8 de maio, promulgou a lei. ABI, Federação PSOL-Rede e Federação PT-PCdoB-PV ajuizaram ações diretas de inconstitucionalidade; em 9 de maio, o relator, ministro Alexandre de Moraes, suspendeu a aplicação da lei até que a Corte analise sua constitucionalidade, segundo a IstoÉ. Em 4 de dezembro de 2026, no plenário virtual aberto até 15 de dezembro, Moraes votou pela validade da lei e pela improcedência das quatro ações, segundo a Agência Brasil; até 5 de dezembro, Dias Toffoli, Gilmar Mendes, Cristiano Zanin e Nunes Marques o acompanharam, com placar de 5 a 0, faltando um voto para a maioria, segundo a Agência Brasil e o Congresso em Foco. Segundo o Congresso em Foco, Moraes considera inconstitucional o perdão aos responsáveis por crimes contra a democracia, e Nunes Marques divergiu nesse ponto. A suspensão determinada em maio vale até o fim do julgamento, segundo a Agência Brasil.",
+      "response": "O Planalto sustentou que a lei representa retrocesso, viola a proporcionalidade, a isonomia e a impessoalidade, e que o texto deveria ter voltado à Câmara após as mudanças feitas pelo Senado. Relator na CCJ do Senado, Esperidião Amin (PP-SC) sustentou que a alteração feita pelo Senado foi emenda de redação, que não muda o conteúdo e, pelo regimento, não precisa passar por nova análise, segundo a Gazeta do Povo; o senador Eduardo Girão (Novo-CE) chamou a derrubada do veto de “iniciativa de pacificação”. Na base do governo, o senador Marcelo Castro (MDB) disse que o texto “alivia para os comandantes do golpe”.",
       "institutions": [
         "Câmara dos Deputados",
         "Senado",
@@ -905,12 +905,20 @@
           "url": "https://www.gazetadopovo.com.br/republica/pl-da-dosimetria-e-aprovado-pelo-senado-texto-vai-a-sancao/"
         },
         {
+          "outlet": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2025/12/17/pl-da-dosimetria-segue-para-sancao"
+        },
+        {
           "outlet": "CNN Brasil",
           "url": "https://www.cnnbrasil.com.br/politica/veja-proximos-passos-apos-lula-vetar-pl-da-dosimetria/"
         },
         {
           "outlet": "Gazeta do Povo",
           "url": "https://www.gazetadopovo.com.br/republica/congresso-derruba-veto-de-lula-ao-pl-da-dosimetria/"
+        },
+        {
+          "outlet": "Agência Câmara",
+          "url": "https://www.camara.leg.br/noticias/1267930-congresso-derruba-veto-ao-projeto-da-dosimetria"
         },
         {
           "outlet": "O Povo",
