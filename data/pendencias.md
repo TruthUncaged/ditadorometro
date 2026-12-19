@@ -1,19 +1,18 @@
 # Pendências para a próxima atualização
 
-Gerado automaticamente em 2026-12-05 pela consolidação (scripts/pendencias.mjs). O pesquisador lê este arquivo no
+Gerado automaticamente em 2026-12-19 pela consolidação (scripts/pendencias.mjs). O pesquisador lê este arquivo no
 Passo 2 e avalia cada item pelas regras normais; nada aqui entra no registro sem fontes verificadas.
 
 ## Fila do pesquisador
 
-Fila (qualificadas, fora por cota de esfera)
+Fila
 
 ## Omissões apontadas pelos verificadores
 
-- **Jornalista de Cachoeiro de Itapemirim (ES) fica 368 dias preso por ordem de Moraes, sob acusação de divulgar notícias falsas contra o Estado Democrático de Direito, sem denúncia e com manifestação do ** (classificacao; códigos prováveis: D4, E2; Prisão de dez. 2022 a dez. 2023, com decisão contrária a parecer do MPF que apontava ausência de crime. Seria o espelho de casos de outro campo já registrados com D4 e E2 (empresarios-whatsapp). Antes de incluir, abrir a matéria de A Gazeta e buscar o desfecho de 2026, se houve arquivamento por Fach)
-  - https://www.gazetadopovo.com.br/vida-e-cidadania/moraes-mantem-jornalista-preso-por-mais-de-um-ano-sem-denuncia-por-criticas-ao-stf/
-  - https://www.agazeta.com.br/es/politica/alexandre-de-moraes-manda-soltar-armandinho-e-mais-tres-no-es-1223
-- **Governo federal afirma ter cortado verba publicitária da Jovem Pan por causa de notícias falsas** (classificacao; códigos prováveis: D10; É uma pista para o Executivo, a esfera menos coberta, e testa D10 no governo atual, espelho de sp-exoneracao-servidora-critica-flavio. A página não respondeu e a data não foi verificada. Só entra com duas fontes de grupos válidos e se a justificativa oficial constar das reportagens.)
-  - https://jornaldebrasilia.com.br/noticias/politica-e-poder/governo-lula-afirma-que-cortou-verba-da-jovem-pan-por-causa-de-fake-news/
-- **Decisão individual de Gilmar Mendes na ADPF 1.259 (Lei do Impeachment) completa um ano sem referendo do plenário** (classificacao; códigos prováveis: F5; Já está na fila do pesquisador e reforço a prioridade: um ano sem referendo é o caso típico de F5. Confirmar que não houve referendo em 2026 e escolher entre revisado e consumado.)
-  - https://www.cnnbrasil.com.br/politica/gilmar-retira-da-pauta-de-julgamento-decisao-sobre-impeachment-de-ministros/
-  - https://www.conjur.com.br/2025-dez-10/gilmar-suspende-parcialmente-decisao-sobre-lei-do-impeachment//?print=1
+- **Dallagnol: decisões individuais cruzadas de Dino e Fux no STF sobre a diplomação; liminar de Fux pendente de referendo por vista de Mendonça** (classificacao; códigos prováveis: F5; Qualificado e fora só pela cota de esfera; entra na próxima execução com o desfecho no TSE.)
+  - https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-faz-apelo-para-tse-definir-situacao-de-dallagnol
+  - https://www.correiodamanha.com.br/politica/2026/12/344065-fux-derruba-decisao-de-dino-e-libera-diplomacao-de-deltan-dallagnol-nesta-quinta-feira.html
+- **Inquérito das fake news contra 11 investigados do Espírito Santo (entre eles Armandinho Fontoura e o jornalista Jackson Rangel) é arquivado no STF depois da saída de Moraes da relatoria** (classificacao; códigos prováveis: D4, E2; É omissão apontada antes. A primeira fonte é coluna e não serve como base de fato: localizar reportagem noticiosa e fonte oficial do arquivamento e registrar as condenações no MP-ES. Os códigos e o status só depois de ler a decisão.)
+  - https://www.agazeta.com.br/colunas/vilmara-fernandes/sem-moraes-na-relatoria-stf-arquiva-inquerito-das-fake-news-contra-11-no-es-1226
+  - https://www.folhavitoria.com.br/politica/preso-armandinho-e-afastado-do-cargo-de-vereador-por-determinacao-da-justica/
+- **STF suspende em 2020 a nomeação de Alexandre Ramagem para a direção-geral da PF (mesmo enredo de Valeixo/Moro)** (classificacao; códigos prováveis: E8; Deve entrar como desdobramento de pf-interferencia-bolsonaro-arquivada, e não como ocorrência nova, se o E8 for adotado. As fontes não foram abertas nesta verificação.)
