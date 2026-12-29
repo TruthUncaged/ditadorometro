@@ -1,31 +1,29 @@
 # Pendências para a próxima atualização
 
-Gerado automaticamente em 2026-12-22 pela consolidação (scripts/pendencias.mjs). O pesquisador lê este arquivo no
+Gerado automaticamente em 2026-12-29 pela consolidação (scripts/pendencias.mjs). O pesquisador lê este arquivo no
 Passo 2 e avalia cada item pelas regras normais; nada aqui entra no registro sem fontes verificadas.
 
 ## Fila do pesquisador
 
 Fila
 
-1. **Tagliaferro condenado pela Primeira Turma** (judiciario; E2 provável).
-   - Fora pela cota de 2 por esfera. Refazer com as correções apontadas em 18/12.
-   - Fontes a abrir: Agência Brasil, "STF condena ex-assessor de Moraes a 11 anos de prisão" (19/12); CNN Brasil, "Primeira Turma do STF condena ex-assessor de Moraes a mais de 11 anos".
-2. **Partido Novo anuncia pedido de impeachment de Flávio Dino pela decisão sobre Dallagnol** (eleicoes; E10).
-   - Só achei a Revista Oeste (direita) e uma coluna do SBT News, sem confirmação de protocolo.
-   - Falta reportagem generalista e o protocolo efetivo. Fontes: https://revistaoeste.com/no-ponto/impeachment-de-flavio-dino-partido-novo/ e a matéria da Veja "A reação do partido Novo à decisão de Flávio Dino" (não aberta).
-3. **André Janones sugere que seguidores processem jornalistas que chamaram o "Exército do Lula" de milícia digital** (legislativo; D8 provável, ou registro como declaração).
-   - Só abri editorial da Folha (opinião) e há links do Google News da Folha e do Estadão que não consegui resolver.
-   - Falta reportagem noticiosa aberta.
-4. **Operação da PF de 22/12 contra o escritório de Flávio Bolsonaro e Willer Tomaz** (desdobramento de `flavio-passaporte`).
-   - Pelas manchetes em g1, O Globo e Poder360, foi autorizada por Moraes. Abrir as páginas na próxima execução.
-5. **Segunda Turma do STF mantém condenação e restrição a reportagem da Amazônia Real** (judiciario; D8).
-   - Só achei Envolverde e Plantão Brasil. Falta fonte generalista.
+1. **Guerra de liminares no caso Dallagnol** (judiciário; F5 provável).
+   - O que se sabe: em 16/12 Dino suspendeu a diplomação na Rcl 95.295 e Fux suspendeu, no mesmo dia, a liminar de Dino. O referendo está com vista de Mendonça e não houve plenário. Em 28/12 Fachin propôs emenda regimental proibindo decisão individual que neutralize a de outro ministro.
+   - Fontes a reabrir: Gazeta do Povo (caso-deltan-dallagnol-acirra-conflito-no-stf-e-coloca-fux-como-contraponto-a-ala-politica), Migalhas 470998, Agência Brasil (fachin-propoe-mudar-regimento-para-conter-guerra-de-liminares-no-stf) e Correio da Manhã 346431.
+   - Por que ficou de fora: parte da cronologia só foi vista em resultados de busca, e a cota do Judiciário já tem Tagliaferro.
+2. **Segunda Turma mantém condenação e retirada de reportagem da Amazônia Real** (judiciário; D8 ou D3).
+   - Fontes: Rios de Notícias (16/12) e Portal dos Jornalistas (24/12).
+   - Falta fonte generalista nacional ou especializada jurídica. O acórdão é de 11/11.
+3. **Novo e pedido de impeachment de Flávio Dino** (eleições; E10). Só há o anúncio de 16/12 (Oeste e Antagonista, linha declarada). Ninguém confirma o protocolo.
+4. **CIDH pede ao Brasil resposta sobre a destituição dos advogados de Tagliaferro** (N5). Só aparece na Revista Oeste e em blogs. Não achei a matéria da Gazeta citada nos candidatos.
 
 ## Omissões apontadas pelos verificadores
 
-- **André Janones sugere que seguidores processem em várias cidades jornalistas que chamaram o “Exército do Lula” de milícia digital** (classificacao; códigos prováveis: D8; Na fila do pesquisador. Até agora só há editorial da Folha, que é opinião. Falta reportagem noticiosa aberta e confirmação de que ações foram ajuizadas: sem ajuizamento, cabe registro como declaração, não como D8. É candidata para o Legislativo, a esfera menos coberta.)
-  - https://www.brasilagro.com.br/conteudo/e-milicia-digital-sim-editorial-folha-de-spaulo.html
-- **Operação da PF de 22/12, autorizada por Moraes, contra o escritório de Flávio Bolsonaro e o advogado Willer Tomaz** (classificacao; códigos prováveis: D9 ou N3, conforme o fundamento; Na fila. Abrir g1, O Globo e Poder360 na próxima execução. Avaliar se a medida tem fato novo (N3 ou desdobramento de flavio-passaporte) ou não (D9).)
-- **Liminar de Fux de 28/09/2026 no caso Dallagnol ainda sem referendo do plenário** (classificacao; códigos prováveis: F5; Já mencionada no summary de dallagnol-liminares-cruzadas, sem ocorrência própria. Acompanhar o tempo até o referendo, como em gilmar-liminar-impeachment.)
+- **Mendonça afasta, por decisão individual, o diretor-geral da PF e o diretor de Inteligência; Dino os reconduz; Fachin suspende as duas decisões (8–9 set. 2026)** (classificacao; códigos prováveis: F5; Não há ocorrência própria no registro: o afastamento só aparece no fundamento do pedido da PGR de 24/12, citado em master-relatorio-pf. São decisões individuais de alto impacto e cruzadas, desfeitas pela Presidência; o status provável é revertido. Avaliar também D12 pelos relatórios de inteligência )
+  - https://www.congressoemfoco.com.br/noticia/122033/andre-mendonca-manda-afastar-andrei-rodrigues-da-direcao-geral-da-pf
+  - https://www.migalhas.com.br/quentes/464202/fachin-suspende-decisoes-de-dino-e-mendonca-sobre-andrei
+  - https://www.gazetadopovo.com.br/republica/fachin-suspende-decisoes-de-mendonca-e-dino-sobre-diretor-da-pf/
+- **Liminares cruzadas de Dino e Fux sobre a diplomação de Deltan Dallagnol, sem referendo de plenário (16–17 dez. 2026)** (classificacao; códigos prováveis: F5; Está na fila desde 22/12 e ainda não tem ocorrência. Já há duas fontes generalistas abertas (SBT News e Band). Teste do espelho: as decisões individuais dos dois lados recebem o mesmo F5, em ocorrência única.)
   - https://sbtnews.sbt.com.br/noticia/politica/fux-derruba-decisao-de-dino-e-mantem-diplomacao-de-dallagnol
-- **Forças Armadas e plataformas sem busca web própria nesta execução** (classificacao; códigos prováveis: —; Minhas buscas também não encontraram fato novo de dezembro de 2026 nesses atores. Os resultados eram de 2022 e 2023, ou matérias de linha declarada sem data verificável sobre notificações da AGU. O pesquisador deve fazer as duas buscas com vocabulários opostos na próxima execução.)
+  - https://www.band.com.br/politica/fux-suspende-decisao-de-dino-e-libera-diplomacao-de-dallagnol-ao-senado
+  - https://gazetadopovo.com.br/republica/caso-deltan-dallagnol-acirra-conflito-no-stf-e-coloca-fux-como-contraponto-a-ala-politica
